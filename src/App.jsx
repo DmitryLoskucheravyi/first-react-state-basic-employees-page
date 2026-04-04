@@ -98,10 +98,12 @@ render() {
   
   return (
     <>
-      <Header employees={employees} increased={increased} />
-      <Search onSearchEnter={this.onSearchEnter} onSwapFilter={this.onSwapFilter} filter={filter}/>
-      <UserInfo data={postData} onDelete={this.onDelete} onProp={this.onProp} />
-      <UserCreate onAdd={this.onAdd} />
+     <div className="container py-4">
+          <Header employees={employees} increased={increased} />
+          <Search onSearchEnter={this.onSearchEnter} onSwapFilter={this.onSwapFilter} filter={filter} />
+          <UserInfo data={postData} onDelete={this.onDelete} onProp={this.onProp} />
+          <UserCreate onAdd={this.onAdd} />
+        </div>
     </>
   )
 }
