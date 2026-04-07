@@ -2,7 +2,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 export function Header({employees, increased}) {
     return (
         <>
-            <div className="employees-n-container bg-dark bg-gradient text-white p-4 rounded shadow-sm mb-2">
+            <div className="employees-n-container bg-dark bg-gradient mb-2 text-white p-4 rounded shadow-sm mb-2">
                 <h1 className="h3 mb-3 fw-semibold">
                     Облік співробітників у компанії
                 </h1>
